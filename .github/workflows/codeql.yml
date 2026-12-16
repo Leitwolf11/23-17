@@ -37,4 +37,4 @@ jobs:
           bazelisk --batch build --spawn_strategy=processwrapper-sandbox --nouse_action_cache \
             --noremote_accept_cached --noremote_upload_local_results --disk_cache= \
             //Sources/Game:23.17
-      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4
+      - uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4
