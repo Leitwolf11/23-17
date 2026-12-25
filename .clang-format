@@ -1,5 +1,5 @@
-# Formatting profile from Progmasoft Core C++ Coding Guidelines.
-# https://github.com/Progmasoft/progmasoft-cpp
+# Formatting profile from Canonique CoreCXX Coding Standards.
+# https://github.com/Canonique/coding-standards
 ---
 Language: Cpp
 BasedOnStyle: LLVM
