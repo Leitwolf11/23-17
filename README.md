@@ -40,7 +40,7 @@ Run `bazelisk test --config=gcc //Tests/...` for the GCC compatibility tests on 
 
 For a desktop archive, first run `bazelisk build //Sources/Game:23.17`. Pass the resulting executable and an output ZIP to `python3 Build/PackageDesktop.py`. Use the `.exe` build output for Windows and pass any required redistributable runtime files with `--runtime`.
 
-Native C++ code follows the [Progmasoft Core C++ Coding Guidelines](https://github.com/Progmasoft/progmasoft-cpp). Bazel packages group implementation, headers, tests and benchmarks under `Sources`, `Headers`, `Tests` and `Benches`.
+Native C++ code follows the [Canonique CoreCXX Coding Standards](https://github.com/Canonique/coding-standards). Bazel packages group implementation, headers, tests and benchmarks under `Sources`, `Headers`, `Tests` and `Benches`.
 
 If you still have the Godot `case.json`, you can import shared observations, the matching clock comparison and the original sighting challenge into a fresh Apartment save with `python3 Build/ImportLegacySave.py GODOT_CASE_JSON NATIVE_SAVE_DIRECTORY`. The Godot badge record and the native service-exit record describe different events. The old checkpoint, timeline and report draft are specific to the Godot case.
 
